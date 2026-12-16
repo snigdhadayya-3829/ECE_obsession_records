@@ -26,9 +26,9 @@ A brief 1–2 sentence description of what this circuit does.
 
 ##  Pictures
 
-![Wiring Diagram](images/wiring.jpg)
+![Wiring Diagram](images/wiring.JPG)
 
-![Working Model](images/working.jpg)
+![Working Model](images/working.JPG)
 
 
 ## Required Libraries
