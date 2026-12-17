@@ -1,6 +1,6 @@
 # Arduino & Embedded Prototypes
 
-A personal archive of my simulated circuits (Wokwi) and real-world breadboard prototypes, complete with code, wiring diagrams, pinouts, and build photos.
+A personal electronics rookie archive of my simulated circuits (Wokwi, Tinkercad, etc. ) and real-world breadboard prototypes, complete with code, wiring diagrams, pinouts, and build photos.
 
 ## Project Index
 
@@ -17,4 +17,3 @@ Each project lives in its own self-contained folder:
 * `libraries.txt` — Required external libraries
 * `README.md` — Pinout table, Wokwi link, and build notes
 * `images/` — Simulation screenshots and breadboard photos
-
