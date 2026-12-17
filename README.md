@@ -6,9 +6,9 @@ A personal archive of my simulated circuits (Wokwi) and real-world breadboard pr
 
 | Project | Description | Key Hardware | Status |
 | :--- | :--- | :--- | :--- |
-| [**DHT11 OLED Monitor**](./dht11-oled-monitor/) | Reads temperature and humidity and displays live values on an I2C screen. | Arduino UNO, DHT11, 0.96" OLED | Simulated |
-| [**Project Two Name**](./project-two-folder/) | Short 1-line summary of what this circuit does. | Arduino R4, Sensor/Actuator | In Progress |
-| [**Project Three Name**](./project-three-folder/) | Short 1-line summary of what this circuit does. | ESP32 / Arduino, Module | Planned |
+| [**DHT22 OLED Monitor**](./dht22-oled-monitor/) | Reads temperature and humidity and displays live values on an I2C screen. | Arduino UNO, DHT22, 0.96" OLED | Simulated |
+| [**Project Two Name**](./project-two-folder/) | Short 1-line summary of what this circuit does. | - | - |
+| [**Project Three Name**](./project-three-folder/) | Short 1-line summary of what this circuit does. | - | - |
 
 ## Repository Structure
 Each project lives in its own self-contained folder:
