@@ -1,4 +1,4 @@
-# Project Name (e.g., DHT22 Temperature & Humidity OLED Monitor)
+# DHT22 Temperature & Humidity OLED MONITOR
 
 **Status:** Simulated in Wokwi
 
