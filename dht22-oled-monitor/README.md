@@ -1,4 +1,4 @@
-# DHT22 Temperature & Humidity OLED MONITOR
+# DHT22 Temperature & Humidity OLED Monitor
 
 **Status:** Simulated in Wokwi
 

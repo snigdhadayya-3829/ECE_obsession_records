@@ -8,6 +8,7 @@ A personal electronics rookie archive of my simulated circuits (Wokwi, Tinkercad
 | :--- | :--- | :--- | :--- |
 | [**DHT22 OLED Monitor**](./dht22-oled-monitor/) | Reads temperature and humidity and displays live values on an I2C screen. | Arduino UNO, DHT22, 0.96" OLED | Simulated |
 | [**LDR Night Lamp**](./LDR-night-lamp/) | Turns on in darkness, turns off only in harsh light (with a twist) | LDR, LED, BC547 NPN Transistor | Tested on breadboard |
+| [**Ultrasonic Distance Sesnor**](./ultrasonic-sensor/) | Senses distance of object and flashes LED accordingly | HC-SR04, RGB LED | Simulated |
 
 ## Repository Structure
 Each project lives in its own self-contained folder:
